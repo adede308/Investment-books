@@ -1,0 +1,151 @@
+rrt<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>www.investbooks.com | Simplified Investment eBooks</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <h1>www.investbooks.com</h1>
+      </div>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#hero">Home</a>
+        <a href="#ebooks">eBooks</a>
+        <a href="#why">Why Invest</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+      <button class="cart-btn" id="openCartBtn" aria-label="Open shopping cart">
+        🛒 <span id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="tag">Smart investing starts with understanding.</p>
+          <h2>Learn Shares, Stocks, ETFs, and Growth Strategies</h2>
+          <p>Discover simple, practical eBooks made for new and busy investors. Affordable, proven, and easy to apply.</p>
+          <a href="#ebooks" class="btn btn-primary">Explore eBooks</a>
+        </div>
+        <div class="hero-cards">
+          <article class="card micro">
+            <h3>Investing Basics</h3>
+            <p>Clear 5-step roadmap to start with confidence.</p>
+          </article>
+          <article class="card micro">
+            <h3>Share Valuation</h3>
+            <p>Learn how to evaluate companies and avoid traps.</p>
+          </article>
+          <article class="card micro">
+            <h3>Portfolio Builder</h3>
+            <p>Create diversified plans with low-risk focus.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="section why">
+      <div class="container">
+        <h3>Why InvestBooks?</h3>
+        <div class="reasons-grid">
+          <div class="reason">
+            <h4>📘 Simplified Guides</h4>
+            <p>Step-by-step lessons with examples and templates.</p>
+          </div>
+          <div class="reason">
+            <h4>⚡ Instant Download</h4>
+            <p>Pay once, download in seconds, start reading tonight.</p>
+          </div>
+          <div class="reason">
+            <h4>💡 Practical Plans</h4>
+            <p>Actionable strategies for stocks, dividends, and wealth growth.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ebooks" class="section ebooks">
+      <div class="container">
+        <div class="section-header">
+          <h3>Featured Investment eBooks</h3>
+          <input type="search" id="search" placeholder="Search eBooks..." aria-label="Search eBooks" />
+        </div>
+        <div id="productsGrid" class="products-grid"></div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section reviews">
+      <div class="container">
+        <h3>What Readers Say</h3>
+        <div class="reviews-grid">
+          <blockquote>
+            <p>"I finally built my first stock watchlist with confidence. The eBook made it easy."</p>
+            <cite>- Aisha B.</cite>
+          </blockquote>
+          <blockquote>
+            <p>"Dives into value investing without the jargon. Fast read and great examples."</p>
+            <cite>- Daniel K.</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="cart-header">
+      <h4>Your Cart</h4>
+      <button id="closeCartBtn" aria-label="Close cart">✕</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-totals">
+      <p>Items: <span id="itemCount">0</span></p>
+      <p>Total: <strong id="cartTotal">$0.00</strong></p>
+    </div>
+    <button id="checkoutBtn" class="btn btn-success">Checkout</button>
+  </aside>
+
+  <div id="checkoutOverlay" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal">
+      <h3 id="checkoutTitle">Order Confirmation</h3>
+      <p id="checkoutSummary" class="checkout-summary"></p>
+      <div class="payment-section">
+        <h4>Select Payment Method</h4>
+        <div class="payment-options">
+          <label class="payment-option">
+            <input type="radio" name="payment" value="card" checked>
+            <span>Credit/Debit Card</span>
+          </label>
+          <label class="payment-option">
+            <input type="radio" name="payment" value="mpesa">
+            <span>M-Pesa</span>
+          </label>
+        </div>
+        <div id="mpesaForm" class="payment-form hidden">
+          <label for="mpesaPhone">M-Pesa Phone Number:</label>
+          <input type="tel" id="mpesaPhone" placeholder="e.g. +254712345678" required>
+        </div>
+      </div>
+      <button id="confirmPurchaseBtn" class="btn btn-primary">Confirm Purchase</button>
+      <button id="closeOverlayBtn" class="btn btn-secondary">Close</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Copyright © 2026 www.investbooks.com. Crafted for new investors.</p>
+      <p>Disclaimer: This information is educational and not financial advice.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
